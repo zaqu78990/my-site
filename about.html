@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <style>
+      * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#login-btn {
+  padding: 6px 12px;
+  background-color: rgb(16, 39, 93);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+#logout-btn {
+  padding: 6px 12px;
+  background-color: rgb(16, 39, 93);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.top-banner {
+  background: rgb(16, 39, 93);
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+}
+.top-banner a {
+  color: white;
+  font-weight: bold;
+  margin-left: 5px;
+}
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 15px 40px;
+  border-bottom: 2px solid rgb(16, 39, 93);
+}
+.main-nav .logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.main-nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+}
+.main-nav .active {
+  font-weight: bold;
+}
+.main-nav .shop-btn,
+.main-nav .login-btn {
+  background: rgb(16, 39, 93);
+  padding: 8px 16px;
+  color: white !important;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+.main-nav .shop-btn:hover,
+.main-nav .login-btn:hover {
+  background: rgb(16, 39, 93);
+}
+.icons {
+  display: flex;
+  gap: 15px;
+  font-size: 18px;
+  cursor: pointer;
+}
+.hamburger {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+.about-section {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 0 30px;
+  margin-left: 200px;
+}
+.about-section h2 {
+  margin-bottom: 15px;
+}
+.about-section p {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.team-section {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+.team-section h2 {
+  margin-bottom: 20px;
+}
+.team-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.team-card {
+  flex: 1;
+  min-width: 250px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px;
+  background: #fff;
+  transition: transform 0.3s ease;
+}
+.team-card:hover {
+  transform: translateY(-5px);
+  background-color: rgb(16, 39, 93);
+  color: white;
+}
+
+footer {
+  background: rgb(16, 39, 93);
+  color: white;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+footer h3 {
+  margin-bottom: 10px;
+}
+footer a {
+  color: white;
+  display: block;
+  margin-bottom: 6px;
+  text-decoration: none;
+}
+footer input {
+  padding: 6px;
+  border: none;
+  border-radius: 3px;
+  width: 100%;
+}
+.app-links img {
+  max-width: 120px;
+  margin-top: 5px;
+}
+.social-icons {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  font-size: 20px;
+}
+@media (max-width: 768px) {
+  .main-nav ul {
+    display: none;
+    flex-direction: column;
+    background: white;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 220px;
+    padding: 15px;
+    border-left: 2px solid rgb(16, 39, 93);
+    border-bottom: 2px solid rgb(16, 39, 93);
+  }
+  .main-nav ul.active {
+    display: flex;
+  }
+  .hamburger {
+    display: block;
+  }
+  .team-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+    </style>
+    <div class="top-banner">
+      Summer Sale For All Suits And Free Express Delivery - OFF 50%! <a href="#">ShopNow</a>
+    </div>
+    <nav class="main-nav">
+      <div class="logo">E-commerce</div>
+      <ul class="menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="/contact/Contact.html">Contact</a></li>
+        <li><a href="#" class="active">About</a></li>
+        <li><a href="/createanaccount/Createanaccount.html">Sign Up</a></li>
+        <li><a class="shop-btn" href="">Shop</a></li>
+      </ul>
+      <div class="icons">
+<nav>
+  <ul class="navbar" style="display:flex; align-items:center; gap:15px; padding:10px;">
+   <!-- Shop -->
+    <li style="display:flex; align-items:center; gap:5px;">
+      <i class="fa fa-shopping-cart"></i>
+      <span id="shop-label" style="display:none;"></span>
+    </li>
+    <!-- User -->
+    <li style="display:flex; align-items:center; gap:5px;">
+      <i class="fa fa-user"></i>
+      <span id="user-label" style="display:none;"></span>
+    </li>
+    <!-- Login/Logout -->
+    <li style="margin-left:auto;">
+      <button id="login-btn" onclick="window.location.href='/login/login.html'">Log in</button>
+      <button id="logout-btn" onclick="logout()" style="display:none;">Log out</button>
+    </li>
+  </ul>
+</nav>
+      </div>
+      <div class="hamburger"><i class="fa fa-bars"></i></div>
+    </nav>
+  </header>
+  <main class="about-section">
+    <h2>Our Story</h2>
+    <p>
+      Launched in 2015, Exclusive is South Asia’s premier online shopping marketplace with an
+      active presence in Bangladesh. Supported by wide range of tailored marketing, data and
+      service solutions, Exclusive has 10,500 sellers and 300 brands and serves 3 millions
+      customers across the region.
+    </p>
+    <p>
+      Exclusive has more than 1 Million products to offer, growing at a very fast. Exclusive offers
+      a diverse assortment in categories ranging from consumer.
+    </p>
+  </main>
+
+  <br>
+  <section class="team-section">
+    <h2>Our Team</h2>
+    <div class="team-cards">
+      <div class="team-card">
+        <h3>John Smith</h3>
+        <p>Designer</p>
+      </div>
+      <div class="team-card">
+        <h3>Alex Stones</h3>
+        <p>Developer</p>
+      </div>
+      <div class="team-card">
+        <h3>Patricia White</h3>
+        <p>Manager</p>
+      </div>
+    </div>
+  </section>
+  <br>
+  <br>
+  <br>
+  <br>
+  <footer>
+    <div class="footer-column">
+      <h3>Exclusive</h3>
+      <p>Subscribe</p>
+      <p>Get 10% off your first order</p>
+      <input type="email" placeholder="Enter your email" />
+    </div>
+    <div class="footer-column">
+      <h3>Support</h3>
+      <p>Dhaka, Bangladesh</p>
+      <p>exclusive@gmail.com</p>
+      <p>+88015-88888-9999</p>
+    </div>
+    <div class="footer-column">
+      <h3>Account</h3>
+      <a href="#">My Account</a>
+      <a href="#">Login/Register</a>
+      <a href="#">Cart</a>
+      <a href="#">Wishlist</a>
+      <a href="#">Shop</a>
+    </div>
+    <div class="footer-column">
+      <h3>Quick Link</h3>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms Of Use</a>
+      <a href="#">FAQ</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="footer-column">
+      <h3>Download App</h3>
+      <p>Save $3 with App New User Only</p>
+      <div class="app-links">
+        <img src="data:image/png;base64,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" alt="QR" />
+        <div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" />
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDb2PR5w9Z7Ih9dEO49zu5FkF9Edh7jXHCwg&s" alt="App Store" />
+        </div>
+      </div>
+      <div class="social-icons">
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-linkedin-in"></i>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ajax-auth.js
+document.addEventListener("DOMContentLoaded", function() {
+
+    // -------------------------
+    // Функция отправки формы
+    // -------------------------
+    async function postForm(url, dataObj) {
+        const params = new URLSearchParams();
+        for (let key in dataObj) if (Object.hasOwn(dataObj, key)) params.append(key, dataObj[key]);
+
+        try {
+            const response = await fetch(url, {
+                method: "POST",
+                headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                body: params
+            });
+            return await response.json();
+        } catch (error) {
+            console.error("Ошибка запроса:", error);
+            return { success: false, message: "Ошибка сервера или неверный ответ" };
+        }
+    }
+
+    // -------------------------
+    // Navbar — обновление кнопок Login/Logout, username и Shop
+    // -------------------------
+    function updateNavbar() {
+        const username = localStorage.getItem("loggedInUser");
+        const loginBtn = document.getElementById("login-btn");
+        const logoutBtn = document.getElementById("logout-btn");
+        const userLabel = document.getElementById("user-label");
+        const shopLabel = document.getElementById("shop-label");
+
+        if (username) {
+            // Показываем username и текст Shop
+            if (loginBtn) loginBtn.style.display = "none";
+            if (logoutBtn) logoutBtn.style.display = "inline-block";
+
+            if (userLabel) {
+                userLabel.textContent = username;
+                userLabel.style.display = "inline";
+            }
+
+            if (shopLabel) {
+                shopLabel.textContent = "Shop";
+                shopLabel.style.display = "inline";
+            }
+        } else {
+            // До логина скрываем все тексты
+            if (loginBtn) loginBtn.style.display = "inline-block";
+            if (logoutBtn) logoutBtn.style.display = "none";
+
+            if (userLabel) userLabel.style.display = "none";
+            if (shopLabel) shopLabel.style.display = "none";
+        }
+    }
+
+    // -------------------------
+    // Функция выхода
+    // -------------------------
+    window.logout = function() {
+        localStorage.removeItem("loggedInUser");
+        updateNavbar();
+    }
+
+    // -------------------------
+    // Обработка формы регистрации
+    // -------------------------
+    const createForm = document.getElementById("createForm");
+    if (createForm) {
+        createForm.addEventListener("submit", async function(e) {
+            e.preventDefault();
+            const formData = {};
+            new FormData(createForm).forEach((value, key) => { formData[key] = value.trim(); });
+            const data = await postForm("/api/create-account", formData);
+            alert(data.message || "Нет ответа");
+            if (data.success) window.location.href = "/login/login.html";
+        });
+    }
+
+    // -------------------------
+    // Обработка формы логина
+    // -------------------------
+    const loginForm = document.getElementById("loginForm");
+    if (loginForm) {
+        loginForm.addEventListener("submit", async function(e) {
+            e.preventDefault();
+            const username = document.getElementById("username").value.trim();
+            const password = document.getElementById("password").value.trim();
+            const data = await postForm("/api/login", { username, password });
+            alert(data.message || "Нет ответа");
+            if (data.success) {
+                // Сохраняем username и обновляем navbar
+                localStorage.setItem("loggedInUser", username);
+                updateNavbar();
+                window.location.href = "/home/project1.html";
+            }
+        });
+    }
+
+    // -------------------------
+    // При загрузке страницы обновляем navbar
+    // -------------------------
+    updateNavbar();
+
+});
+
+    const hamburger = document.querySelector(".hamburger");
+    const menu = document.querySelector(".menu");
+
+    hamburger.addEventListener("click", () => {
+      menu.classList.toggle("active");
+      hamburger.innerHTML = menu.classList.contains("active") 
+        ? '<i class="fa fa-times"></i>' 
+        : '<i class="fa fa-bars"></i>';
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <style>
+    .main-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #ffffff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+  }
+  
+  .menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+  }
+  
+  .menu li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+  }
+  
+  .shop-btn {
+    background-color: rgb(16, 39, 93);
+    padding: 6px 14px;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .nav-icons input[type='text'] {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+
+  #login-btn {
+    padding: 6px 12px;
+    background-color: rgb(16, 39, 93);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  #logout-btn {
+    padding: 6px 12px;
+    background-color: rgb(16, 39, 93);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  
+  .nav-icons i {
+    font-size: 1.2em;
+    color: #333;
+  }
+
+.image-slider {
+  width: 800px; 
+  margin: 0 auto;
+}
+
+.main-image {
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.thumbnail-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.thumbnail-row img {
+  width: 150px;
+  height: 100px;
+  object-fit: cover;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.thumbnail-row img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgb(16, 39, 93);
+}
+
+  .slider-with-buttons {
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+    background-color: #f7f7f7;
+  }
+  
+  .image-wrapper {
+    position: relative;
+    width: 60%;
+  }
+  
+  .image-wrapper img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+  }
+  
+  .slider-controls {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+  }
+  
+  .slider-controls button {
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .slider-controls button:hover {
+    background-color: rgb(16, 39, 93);
+  }
+
+  .top-banner { 
+    background-color: rgb(16, 39, 93); 
+    color: white; text-align: center; 
+    padding: 5px; 
+    font-weight: bold; 
+    font-size: 1.1em; 
+}
+a {
+    color: white;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #ffffff;
+    color: #1f1f1f;
+    margin: 0;
+    padding: 2rem;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  .tag {
+    display: inline-block;
+    color: white;
+    background-color: rgb(16, 39, 93);
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+  }
+  
+  h1 {
+    font-size: 2.2rem;
+    margin: 1rem 0 2rem;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+  
+  .item {
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgb(16, 39, 93);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .item img {
+    max-width: 50%;
+    height: auto;
+  }
+  
+  .item .text {
+    flex: 1;
+    margin-left: 1rem;
+  }
+  
+  .item h2 {
+    margin: 0;
+    font-size: 1.4rem;
+  }
+  
+  .item a {
+    color: #333;
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+  
+  .item a:hover {
+    text-decoration: underline;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  .tag {
+    display: inline-block;
+    color: white;
+    background-color: rgb(16, 39, 93);
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+  }
+  
+  h1 {
+    font-size: 2rem;
+    margin: 1rem 0 2rem;
+  }
+  
+  .promo {
+    display: flex;
+    background-color: #f2cd88;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .promo-image img {
+    max-width: 400px;
+    height: auto;
+    display: block;
+    width: 110%;
+    height: 100%;
+  }
+  
+  .promo-text {
+    padding: 2rem;
+    flex: 1;
+  }
+  
+  .promo-label {
+    color: rgb(16, 39, 93);
+    font-weight: bold;
+    font-size: 0.9rem;
+  }
+  
+  .promo-text h2 {
+    font-size: 2rem;
+    margin: 0.5rem 0;
+  }
+  
+  .promo-text p {
+    margin: 0.5rem 0 1rem;
+    font-size: 1rem;
+  }
+  
+  .countdown {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .countdown div {
+    background-color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    text-align: center;
+    min-width: 60px;
+  }
+  
+  .countdown span {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .countdown small {
+    font-size: 0.75rem;
+    color: #666;
+  }
+  
+  .shop-button {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  
+  .shop-button:hover {
+    background-color: #000;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: white;
+    color: #000;
+  }
+  
+  .top-section {
+    padding: 40px 60px 10px;
+  }
+  
+  .label {
+    display: flex;
+    align-items: center;
+    color: rgb(16, 39, 93);
+    font-weight: bold;
+  }
+  
+  .label .icon {
+    width: 10px;
+    height: 20px;
+    background: rgb(16, 39, 93);
+    margin-right: 8px;
+    border-radius: 2px;
+  }
+  
+  .top-section h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-top: 10px;
+  }
+  
+  .promo-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: black;
+    color: white;
+    padding: 60px;
+  }
+  
+  .promo-content {
+    max-width: 50%;
+  }
+  
+  .promo-content .tagline {
+    font-weight: bold;
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+  
+  .promo-content h2 {
+    font-size: 3rem;
+    margin: 0;
+  }
+  
+  .promo-content h2 span {
+    font-weight: bold;
+  }
+  
+  .promo-content .desc {
+    margin: 20px 0;
+    font-size: 1rem;
+    opacity: 0.8;
+  }
+  
+  .promo-content button {
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .promo-content button:hover {
+    background: white;
+    color: rgb(0, 0, 0);
+  }
+  
+  .promo-image img {
+    height: 100%;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Georgia', serif;
+    background: #f5f5f5;
+    color: #2e2e2e;
+  }
+
+  .feedback-section {
+    padding: 60px 20px;
+    text-align: center;
+  }
+
+  .feedback-section h2 {
+    font-size: 36px;
+    color: rgb(16, 39, 93);
+    margin-bottom: 50px;
+  }
+
+  .feedback-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .feedback-box {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 
+      background-color 0.3s ease,
+      color 0.3s ease,
+      transform 0.3s ease,
+      box-shadow 0.3s ease;
+    transform: scale(1);
+  }
+
+  .feedback-box:hover {
+    background-color: rgb(16, 39, 93);
+    color: #ffffff;
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  }
+
+  .quote {
+    color: rgb(16, 39, 93);
+    font-size: 24px;
+    transition: color 0.3s ease;
+  }
+
+  .feedback-box:hover .quote {
+    color: #ffffff;
+  }
+
+  .name {
+    font-weight: bold;
+    color: rgb(16, 39, 93);
+    margin-top: 10px;
+    font-size: 18px;
+    transition: color 0.3s ease;
+  }
+
+  .feedback-box:hover .name {
+    color: #ffffff;
+  }
+
+  .text {
+    margin-top: 15px;
+    font-family: 'Arial', sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    opacity: 0.9;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+
+  .feedback-box:hover .text {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+
+  .feedback-box.sarah {
+    background-color: #d4dffa;
+  }
+
+  .feedback-box.sarah:hover {
+    background-color: rgb(16, 39, 93);
+  }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  body {
+background: #f9f9f9;
+}
+
+.section {
+padding: 100px 20px 40px;
+background: #f9f9f9;
+}
+
+.section-header {
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+margin-left: 40px;
+}
+
+.section-header p {
+color: rgb(16, 39, 93);
+font-size: 14px;
+display: flex;
+align-items: center;
+}
+
+.section-header p::before {
+content: "";
+display: inline-block;
+width: 11px;
+height: 20px;
+background-color: rgb(16, 39, 93);
+margin-right: 10px;
+border-radius: 16%;
+}
+
+.section-header h2 {
+font-size: 2em;
+margin-top: 10px;
+color: #333;
+}
+
+footer {
+background-color: rgb(16, 39, 93);
+color: #fff;
+padding: 50px 30px;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-around;
+width: 1520px;
+margin-left: -160px;
+}
+
+.footer-column {
+flex: 1;
+min-width: 200px;
+margin: 20px;
+}
+
+.footer-column h3 {
+font-size: 16px;
+margin-bottom: 15px;
+font-weight: bold;
+}
+
+.footer-column p,
+.footer-column a,
+.footer-column input {
+font-size: 14px;
+color: #fff;
+text-decoration: none;
+margin-bottom: 10px;
+display: block;
+}
+
+.footer-column input[type="email"] {
+padding: 8px;
+border: 1px solid #fff;
+border-radius: 5px;
+background: transparent;
+color: #fff;
+}
+
+.footer-column input[type="email"]::placeholder {
+color: #eee;
+}
+
+.app-links {
+display: flex;
+align-items: center;
+gap: 10px;
+margin-top: 10px;
+}
+
+.app-links img {
+height: 30px;
+}
+
+.social-icons {
+margin-top: 15px;
+}
+
+.social-icons i {
+margin-right: 10px;
+font-size: 18px;
+cursor: pointer;
+}
+
+    .products-section {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .products-section h4 {
+      color: rgb(16, 39, 93);
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .products-section h2 {
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    .products-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .product-card img {
+      width: 220px;
+      height: auto;
+      margin-bottom: 20px;
+    }
+
+    .product-card h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .product-card p {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .product-card button {
+      padding: 10px 20px;
+      border: 1px solid #000;
+      background: transparent;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .product-card button:hover {
+      background: #000;
+      color: #fff;
+    }
+
+.product-card {
+  text-align: center;
+  transform: scale(1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: scale(0.9);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+#btn500 {
+  color: white;
+}
+  </style>
+    <header>
+        <div class="top-banner">
+          Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%! <a href="#">ShopNow</a>
+        </div>
+        <nav class="main-nav">
+          <div class="logo">E-commerce</div>
+          <ul class="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="/contact/Contact.html">Contact</a></li>
+            <li><a href="/about/about.html">About</a></li>
+            <li><a href="/createanaccount/Createanaccount.html">Sign Up</a></li>
+            <li><a class="shop-btn" id="btn500" href="#">Shop</a></li>
+          </ul>
+
+  <div class="nav-icons">
+  <input type="text" placeholder="What are you looking for?">
+  <nav>
+  <ul class="navbar" style="display:flex; align-items:center; gap:15px; padding:10px;">
+   <!-- Shop -->
+    <li style="display:flex; align-items:center; gap:5px;">
+      <i class="fa fa-shopping-cart"></i>
+      <span id="shop-label" style="display:none;"></span>
+    </li>
+    <!-- User -->
+    <li style="display:flex; align-items:center; gap:5px;">
+      <i class="fa fa-user"></i>
+      <span id="user-label" style="display:none;"></span>
+    </li>
+    <!-- Login/Logout -->
+    <li style="margin-left:auto;">
+      <button id="login-btn" onclick="window.location.href='/login/login.html'">Log in</button>
+      <button id="logout-btn" onclick="logout()" style="display:none;">Log out</button>
+    </li>
+  </ul>
+</nav>
+</div>
+        </nav>
+      </header>
+      <section class="image-slider">
+        <div class="main-image">
+          <img id="currentImage" src="https://images.watchfinder.co.uk/images/watchfinderimages/media/articles/0/2025/02/28/OmegaSpeedmaster.jpg" alt="Main Preview">
+        </div>
+        <div class="thumbnail-row">
+          <img src="https://www.tous.com/es-es/boutique-rolex/blog/assets/uploads/Diseno-sin-titulo.jpg" onclick="changeImage(this)" alt="Thumb 1">
+          <img src="https://de9mvi9pqgvkh.cloudfront.net/media/contentmanager/content/a3dc91731340751tommy-automatico.png" onclick="changeImage(this)" alt="Thumb 2">
+          <img src="https://www.aeliadutyfree.co.nz/media/wysiwyg/tissot_aelia_single_banner_mobile_10800x874.jpg" onclick="changeImage(this)" alt="Thumb 3">
+          <img src="https://www.h2hubwatches.com/cdn/shop/articles/EA_blog_banner_95769f17-c8ed-452e-9305-b34e6604cf62.jpg" onclick="changeImage(this)" alt="Thumb 4">
+        </div>
+      </section>
+  <div class="container">
+    <span class="tag">Featured</span>
+    <h1>Shop Collection</h1>
+
+    <div class="grid">
+      <div class="item headband">
+        <img src="https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw087ee41b/product-pictures/1ab75cfe-7d38-4139-838e-9db1eb30ad1e_T125-617-16-041-00_shadow.png?sm=fit&sw=800&sh=800,gravity=center" alt="Tissot" />
+        <div class="text">
+          <h2>Tissot</h2>
+          <a href="#">Collection →</a>
+        </div>
+      </div>
+      <div class="item earbuds">
+        <img src="https://time.ge/upload/iblock/94c/bcgybxdih9cxc0ubxavbxhfu9q51rog2.png" alt="A|X" />
+        <div class="text">
+          <h2>A|X</h2>
+          <a href="#">Collection →</a>
+        </div>
+      </div>
+      <div class="item accessories">
+        <img src="https://thewatchstore.ph/cdn/shop/files/1710700_LRG_rgb_Web.png?v=1745891494" alt="Tommy Hilfiger" />
+        <div class="text">
+          <h2>Tommy Hilfiger</h2>
+          <a href="#">Collection →</a>
+        </div>
+      </div>
+    </div>
+
+  <div class="container">
+    <span class="tag">Featured</span>
+    <h1>Promotion</h1>
+
+    <div class="promo">
+      <div class="promo-image">
+        <img src="https://images.squarespace-cdn.com/content/v1/581b5c19e3df28f244eaf150/1689158827541-9JLCVU26YOHQQPQGCGSF/Tissot%2BSeastar%2BMan%2BPatio.jpg" alt="Man with Watch" />
+      </div>
+      <div class="promo-text">
+        <span class="promo-label">PROMOTION</span>
+        <h2>Hurry up! 40% OFF</h2>
+        <p>Thousands of high tech are waiting for you</p>
+
+        <p class="expires">Offer expires in:</p>
+        <div class="countdown">
+          <div><span id="days">00</span><small>Days</small></div>
+          <div><span id="hours">00</span><small>Hours</small></div>
+          <div><span id="minutes">00</span><small>Minutes</small></div>
+          <div><span id="seconds">00</span><small>Seconds</small></div>
+        </div>
+
+        <button class="shop-button">Shop now</button>
+      </div>
+    </div>
+  </div>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Special Promotion - Luxy Watch</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section class="top-section">
+    <div class="label">
+      <span class="icon"></span>
+      <span class="text">Our Products</span>
+    </div>
+    <h1>Special promotion</h1>
+  </section>
+
+  <section class="promo-section">
+    <div class="promo-content">
+      <p class="tagline">Pro.Beyond.</p>
+      <h2>Luxy Watch <span>Pro</span></h2>
+      <p class="desc">Created to change everything for the better. For everyone</p>
+      <button onclick="shopNow()">Shop Now</button>
+    </div>
+    <div class="promo-image">
+      <img src="https://i.ytimg.com/vi/1f0Imc0GCO0/maxresdefault.jpg" alt="Luxy Watch" />
+    </div> 
+  </section>
+<body>
+<div class="feedback-section">
+  <h2>Feedback Corner</h2>
+  <div class="feedback-container">
+    <div class="feedback-box">
+      <div class="quote">“</div>
+      <div class="name">Emily Wilson</div>
+      <div class="text">
+        The customer experience was exceptional from start to finish. The website is user-friendly, the checkout process was smooth, and the clothes I ordered fit perfectly. I’m beyond satisfied!
+      </div>
+    </div>
+    <div class="feedback-box sarah">
+      <div class="quote">“</div>
+      <div class="name">Sarah Thompson</div>
+      <div class="text">
+        I absolutely love the quality and style of the clothing I purchased from this website. Customer service was outstanding, and I received my order quickly. Highly recommended!
+      </div>
+    </div>
+    <div class="feedback-box">
+      <div class="quote">“</div>
+      <div class="name">Olivia Martinez</div>
+      <div class="text">
+        I had a great experience shopping on this website. The clothes I bought are fashionable and comfortable. Highly satisfied!
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="/js/project1.js"></script>
+</body>
+<body>
+  <div class="section">
+    <div class="section-header">
+      <p>Our Products</p>
+      <h2>Explore Our Products</h2>
+
+  <section class="products-section">
+    <div class="products-container">
+      
+      <div class="product-card">
+        <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYPD3ref_VW_34FR+watch-case-49-titanium-black-ultra3_VW_34FR+watch-face-49-ocean-ultra3_VW_34FR?wid=2000&hei=2000&fmt=png-alpha&.v=VEREVGFsQzRDQXZXemdUckh4dmo3M2pDV2hhem5qNnpDenFtKzI1OXdzWjRaeVR4RW9XWXhWVHRHeXZEa3AwcDZpTzZlS09Bd0x4ZHpLanhpRFM3bEpiVmVXUVJPYnV1S0FZc3FMLzd3SDRnOU9JK2FiREp0NjJzM2tyL0pNQW9TcWU0Y1dndHNieXpwWHZCbWZnWDlic3VWT0FYT3FNWDhtMVRPWnUyZlg3R2luVWo2aDZobi81MTZVZUxIYW1uZm1veGJ2MXNWLzV2eHpiRi9CMTRadw" alt="Apple Watch">
+        <h3>Apple Watch</h3>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nostrum vitae recusandae, natus voluptas assumenda.</p>
+        <button>Shop Now</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://www.pngall.com/wp-content/uploads/15/Rolex-PNG-Images-HD.png" alt="Luxy watch">
+        <h3>Luxy Watch</h3>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nostrum vitae recusandae, natus voluptas assumenda.</p>
+        <button>Shop Now</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://gandgtimepieces.com/cdn/shop/products/m126300-0020.webp?v=1755698455" alt="Expensive watch">
+        <h3>Expensive Watch</h3>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nostrum vitae recusandae, natus voluptas assumenda.</p>
+        <button>Shop Now</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://monards.com.au/cdn/shop/files/OMG33210415103001.png?v=1687934513&width=1200" alt="Rich watch">
+        <h3>Rich Watch</h3>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nostrum vitae recusandae, natus voluptas assumenda.</p>
+        <button>Shop Now</button>
+      </div>
+
+    </div>
+  </section>
+
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+  </div> 
+  <footer>
+    <div class="footer-column">
+      <h3>Exclusive</h3>
+      <p>Subscribe</p>
+      <p>Get 10% off your first order</p>
+      <input type="email" placeholder="Enter your email" />
+    </div><div class="footer-column">
+  <h3>Support</h3>
+  <p>111 Bijoy sarani, Dhaka, DH 1515, Bangladesh.</p>
+  <p>exclusive@gmail.com</p>
+  <p>+88015-88888-9999</p>
+</div>
+
+<div class="footer-column">
+  <h3>Account</h3>
+  <a href="#">My Account</a>
+  <a href="#">Login / Register</a>
+  <a href="#">Cart</a>
+  <a href="#">Wishlist</a>
+  <a href="#">Shop</a>
+</div>
+
+<div class="footer-column">
+  <h3>Quick Link</h3>
+  <a href="#">Privacy Policy</a>
+  <a href="#">Terms Of Use</a>
+  <a href="#">FAQ</a>
+  <a href="#">Contact</a>
+</div>
+
+<div class="footer-column">
+  <h3>Download App</h3>
+  <p>Save $3 with App New User Only</p>
+  <div class="app-links">
+    <img src="data:image/png;base64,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" alt="QR" />
+    <div>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" />
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDb2PR5w9Z7Ih9dEO49zu5FkF9Edh7jXHCwg&s" alt="App Store" />
+    </div>
+  </div>
+  <div class="social-icons">
+    <i class="fab fa-facebook-f"></i>
+    <i class="fab fa-instagram"></i>
+    <i class="fab fa-twitter"></i>
+    <i class="fab fa-linkedin-in"></i>
+  </div>
+</div>
+  </footer>
+</body>
+        <script>
+          // ajax-auth.js
+document.addEventListener("DOMContentLoaded", function() {
+
+    // -------------------------
+    // Функция отправки формы
+    // -------------------------
+    async function postForm(url, dataObj) {
+        const params = new URLSearchParams();
+        for (let key in dataObj) if (Object.hasOwn(dataObj, key)) params.append(key, dataObj[key]);
+
+        try {
+            const response = await fetch(url, {
+                method: "POST",
+                headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                body: params
+            });
+            return await response.json();
+        } catch (error) {
+            console.error("Ошибка запроса:", error);
+            return { success: false, message: "Ошибка сервера или неверный ответ" };
+        }
+    }
+
+    // -------------------------
+    // Navbar — обновление кнопок Login/Logout, username и Shop
+    // -------------------------
+    function updateNavbar() {
+        const username = localStorage.getItem("loggedInUser");
+        const loginBtn = document.getElementById("login-btn");
+        const logoutBtn = document.getElementById("logout-btn");
+        const userLabel = document.getElementById("user-label");
+        const shopLabel = document.getElementById("shop-label");
+
+        if (username) {
+            // Показываем username и текст Shop
+            if (loginBtn) loginBtn.style.display = "none";
+            if (logoutBtn) logoutBtn.style.display = "inline-block";
+
+            if (userLabel) {
+                userLabel.textContent = username;
+                userLabel.style.display = "inline";
+            }
+
+            if (shopLabel) {
+                shopLabel.textContent = "Shop";
+                shopLabel.style.display = "inline";
+            }
+        } else {
+            // До логина скрываем все тексты
+            if (loginBtn) loginBtn.style.display = "inline-block";
+            if (logoutBtn) logoutBtn.style.display = "none";
+
+            if (userLabel) userLabel.style.display = "none";
+            if (shopLabel) shopLabel.style.display = "none";
+        }
+    }
+
+    // -------------------------
+    // Функция выхода
+    // -------------------------
+    window.logout = function() {
+        localStorage.removeItem("loggedInUser");
+        updateNavbar();
+    }
+
+    // -------------------------
+    // Обработка формы регистрации
+    // -------------------------
+    const createForm = document.getElementById("createForm");
+    if (createForm) {
+        createForm.addEventListener("submit", async function(e) {
+            e.preventDefault();
+            const formData = {};
+            new FormData(createForm).forEach((value, key) => { formData[key] = value.trim(); });
+            const data = await postForm("/api/create-account", formData);
+            alert(data.message || "Нет ответа");
+            if (data.success) window.location.href = "/login/login.html";
+        });
+    }
+
+    // -------------------------
+    // Обработка формы логина
+    // -------------------------
+    const loginForm = document.getElementById("loginForm");
+    if (loginForm) {
+        loginForm.addEventListener("submit", async function(e) {
+            e.preventDefault();
+            const username = document.getElementById("username").value.trim();
+            const password = document.getElementById("password").value.trim();
+            const data = await postForm("/api/login", { username, password });
+            alert(data.message || "Нет ответа");
+            if (data.success) {
+                // Сохраняем username и обновляем navbar
+                localStorage.setItem("loggedInUser", username);
+                updateNavbar();
+                window.location.href = "/home/project1.html";
+            }
+        });
+    }
+
+    // -------------------------
+    // При загрузке страницы обновляем navbar
+    // -------------------------
+    updateNavbar();
+
+});
+
+  window.addEventListener("load", () => {
+    function startCountdown(targetDate) {
+      const daysEl = document.getElementById('days');
+      const hoursEl = document.getElementById('hours');
+      const minutesEl = document.getElementById('minutes');
+      const secondsEl = document.getElementById('seconds');
+
+      function updateCountdown() {
+        const now = new Date().getTime();
+        const distance = targetDate - now;
+
+        if (distance <= 0) {
+          daysEl.textContent = "00";
+          hoursEl.textContent = "00";
+          minutesEl.textContent = "00";
+          secondsEl.textContent = "00";
+          return;
+        }
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((distance / (1000 * 60)) % 60);
+        const seconds = Math.floor((distance / 1000) % 60);
+
+        daysEl.textContent = String(days).padStart(2, '0');
+        hoursEl.textContent = String(hours).padStart(2, '0');
+        minutesEl.textContent = String(minutes).padStart(2, '0');
+        secondsEl.textContent = String(seconds).padStart(2, '0');
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+    }
+
+    const now = new Date();
+    const futureDate = new Date(now.getTime() + 2 * 24 * 60 * 60 * 1000);
+    startCountdown(futureDate);
+
+    function shopNow() {
+      alert("Redirecting to shop...");
+    }
+
+    // === СЛАЙДЕР ===
+    const images = [
+      "https://images.watchfinder.co.uk/images/watchfinderimages/media/articles/0/2025/02/28/OmegaSpeedmaster.jpg",
+      "https://www.tous.com/es-es/boutique-rolex/blog/assets/uploads/Diseno-sin-titulo.jpg",
+      "https://de9mvi9pqgvkh.cloudfront.net/media/contentmanager/content/a3dc91731340751tommy-automatico.png",
+      "https://www.aeliadutyfree.co.nz/media/wysiwyg/tissot_aelia_single_banner_mobile_10800x874.jpg",
+      "https://www.h2hubwatches.com/cdn/shop/articles/EA_blog_banner_95769f17-c8ed-452e-9305-b34e6604cf62.jpg",
+    ];
+
+    let currentIndex = 0;
+    const currentImage = document.getElementById("currentImage");
+    const thumbnails = document.querySelectorAll(".thumbnail-row img");
+    let interval;
+
+    function showImage(index) {
+      currentImage.src = images[index];
+      currentIndex = index;
+      thumbnails.forEach((thumb, i) => {
+        thumb.style.border = i === index ? "3px solid rgb(16,74,145)" : "none";
+      });
+    }
+
+    function startAutoSlide() {
+      interval = setInterval(() => {
+        currentIndex = (currentIndex + 1) % images.length;
+        showImage(currentIndex);
+      }, 3000);
+    }
+
+    thumbnails.forEach((thumb, i) => {
+      thumb.addEventListener("click", () => {
+        clearInterval(interval);
+        showImage(i);
+        startAutoSlide();
+      });
+    });
+
+    // стартуем
+    showImage(0);
+    startAutoSlide();
+  });
+</script>
+</body>
+</html>
